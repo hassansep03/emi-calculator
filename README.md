@@ -1,6 +1,6 @@
 # Loan EMI Calculator
 
-A small loan EMI calculator built as a reusable web component, `<emi-calculator>`, using only HTML, CSS and JavaScript (no libraries, no build step).
+A small loan EMI calculator, `<emi-calculator>`, developed using HTML, CSS and JavaScript.
 
 ## Features
 - Inputs: loan amount, yearly interest rate, tenure (years or months)
@@ -32,7 +32,7 @@ Open `index.html` in a browser. Nothing to install.
 ## Files
 - `index.html` – demo page
 - `style.css` – page styles
-- `emi-calculator.js` – the web component (its own styles live inside it, in Shadow DOM)
+- `emi-calculator.js` – the web component
 
 ## Live demo
-Add your GitHub Pages link here after you publish.
+https://hassansep03.github.io/emi-calculator/
