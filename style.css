@@ -1,0 +1,12 @@
+:root { --paper: #eef3f1; --ink: #12332e; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+main { max-width: 900px; margin: 0 auto; padding: 40px 16px 64px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.7rem, 5vw, 2.6rem); line-height: 1.15; margin: 0 0 10px; }
+.lead { margin: 0 0 28px; max-width: 60ch; }
